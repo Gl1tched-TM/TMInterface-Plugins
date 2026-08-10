@@ -48,3 +48,10 @@ Allows you to go forward by one frame (0.01s) and go back, functionality is not 
 # State Holder
 
 Removes the hassle of constantly putting back the load_state command into your input file when constantly using incremental or bruteforce.
+
+
+# State Scrubber
+
+<img width="455" height="309" alt="Untitled1" src="https://github.com/user-attachments/assets/5cdad961-e177-48a3-ac17-e6a1d46319b4" />
+
+This plugin allows you to scrub through a replay that has been previously validated.
