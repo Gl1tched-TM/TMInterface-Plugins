@@ -1,11 +1,7 @@
 // Documentation available at https://donadigo.com/tminterface/plugins/api
 array<SimulationState@> stateScrub;
-bool Pause;
-bool RplyMd;
-bool freeze;
 int slider;
 int statenumber;
-bool finished;
 
 
 void freezeVehicle(SimulationManager@ simManager) {
@@ -16,29 +12,10 @@ void freezeVehicle(SimulationManager@ simManager) {
 
 
 void OnRunStep(SimulationManager@ simManager) {
-
-    //save states
-    /*if (simManager.RaceTime >= 0 and !simManager.PlayerInfo.RaceFinished) {
-        stateScrub.Add(simManager.SaveState());
-        statenumber += 1;
-    }
-    if (simManager.RaceTime < 0) {
-        statenumber = 0;
-    }
-
-    //stop if race is done
-    if (simManager.PlayerInfo.RaceFinished) {
-        finished = true;
-    }
-    */
-
-    
     if (simManager.RaceTime >= 0 and stateScrub.Length > 0) {
         simManager.RewindToState(stateScrub[slider], false);
         freezeVehicle(simManager);
     }
- 
-    
 }
 
 
