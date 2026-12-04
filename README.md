@@ -41,9 +41,7 @@ This can be found in the Settings tab in the TMInterface console.
 
 # Frame Advance 2
 
-Allows you to go forward by one frame (0.01s) and go back, functionality is not 100% consistent yet.
-
-
+Allows you to go forward by one or more frames (0.01s) and go back one or more frames.
 
 # State Holder
 
